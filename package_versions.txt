@@ -67,9 +67,9 @@ gzip                           1.14-1~exp2ubuntu1.1                   deb
 h11                            0.16.0                                 python                      
 hf-xet                         1.8.0                                  python                      
 hostname                       3.25build1                             deb                         
-httpcore2                      2.17.1                                 python                      
-httpx2                         2.17.1                                 python                      
-huggingface-hub                2.5.0                                  python                      
+httpcore2                      2.18.0                                 python                      
+httpx2                         2.18.0                                 python                      
+huggingface-hub                2.6.0                                  python                      
 idna                           3.21                                   python                      
 importlib-metadata             8.7.1                                  python                      
 init-system-helpers            1.69                                   deb                         
@@ -217,6 +217,6 @@ ubuntu-keyring                 2023.11.28.1build1                     deb
 util-linux                     2.41.3-3ubuntu2.4                      deb                         
 wheel                          0.46.3                                 python                      
 wyoming                        1.12.0                                 python                      
-wyoming-faster-whisper         3.10.0                                 python                      
+wyoming-faster-whisper         3.10.1                                 python                      
 zipp                           3.23.0                                 python                      
 zlib1g                         1:1.3.dfsg+really1.3.1-1ubuntu3.2      deb                         
