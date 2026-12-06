@@ -23,7 +23,7 @@ coreutils                      9.5-1ubuntu2+0.0.0~ubuntu25            deb
 coreutils-from-uutils          0.0.0~ubuntu25                         deb                         
 cron                           3.0pl1-200ubuntu1                      deb                         
 cron-daemon-common             3.0pl1-200ubuntu1                      deb                         
-ctranslate2                    4.9.1                                  python                      
+ctranslate2                    4.9.2                                  python                      
 curl                           8.18.0-1ubuntu2.8                      deb                         
 dash                           0.5.12-12ubuntu3                       deb                         
 debconf                        1.5.92                                 deb                         
@@ -33,7 +33,7 @@ dirmngr                        2.4.8-4ubuntu3.1                       deb
 dpkg                           1.23.7ubuntu1                          deb                         
 e2fsprogs                      1.47.2-3ubuntu4                        deb                         
 faster-whisper                 1.2.1                                  python                      
-filelock                       4.3.2                                  python                      
+filelock                       4.3.3                                  python                      
 findutils                      4.10.0-3build2                         deb                         
 flatbuffers                    25.12.19                               python                      
 fsspec                         2026.9.0                               python                      
