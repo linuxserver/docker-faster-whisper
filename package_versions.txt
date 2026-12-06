@@ -21,7 +21,7 @@ click                        8.5.1                              python
 coreutils                    9.4-3ubuntu6.3                     deb                      
 cron                         3.0pl1-184ubuntu2                  deb                      
 cron-daemon-common           3.0pl1-184ubuntu2                  deb                      
-ctranslate2                  4.9.1                              python                   
+ctranslate2                  4.9.2                              python                   
 curl                         8.5.0-2ubuntu10.16                 deb                      
 dash                         0.5.12-6ubuntu5                    deb                      
 debconf                      1.5.86ubuntu1                      deb                      
@@ -31,7 +31,7 @@ dirmngr                      2.4.4-2ubuntu17.6                  deb
 dpkg                         1.22.6ubuntu6.6                    deb                      
 e2fsprogs                    1.47.0-2.4~exp1ubuntu4.1           deb                      
 faster-whisper               1.2.1                              python                   
-filelock                     4.3.2                              python                   
+filelock                     4.3.3                              python                   
 findutils                    4.9.0-5build1                      deb                      
 flatbuffers                  25.12.19                           python                   
 fsspec                       2026.9.0                           python                   
@@ -162,7 +162,7 @@ netcat-openbsd               1.226-1ubuntu2                     deb
 numpy                        2.5.5                              python                   
 nvidia-cublas-cu12           12.9.3.13                          python                   
 nvidia-cuda-nvrtc-cu12       12.9.86                            python                   
-nvidia-cudnn-cu12            9.28.1.4                           python                   
+nvidia-cudnn-cu12            9.29.0.40                          python                   
 onnxruntime                  1.32.0                             python                   
 openssl                      3.0.13-0ubuntu3.17                 deb                      
 packaging                    26.3                               python                   
