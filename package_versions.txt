@@ -30,10 +30,10 @@ debconf                        1.5.92                                 deb
 debianutils                    5.23.2build1                           deb                         
 diffutils                      1:3.12-1ubuntu0.1                      deb                         
 dirmngr                        2.4.8-4ubuntu3.1                       deb                         
-dpkg                           1.23.7ubuntu1                          deb                         
+dpkg                           1.23.7ubuntu1.1                        deb                         
 e2fsprogs                      1.47.2-3ubuntu4                        deb                         
 faster-whisper                 1.2.1                                  python                      
-filelock                       4.5.3                                  python                      
+filelock                       4.6.1                                  python                      
 findutils                      4.10.0-3build2                         deb                         
 flatbuffers                    26.12.11                               python                      
 fsspec                         2026.9.0                               python                      
@@ -197,7 +197,7 @@ python3-venv                   3.14.3-0ubuntu2                        deb
 python3.14                     3.14.4-1ubuntu0.2                      deb                         
 python3.14-minimal             3.14.4-1ubuntu0.2                      deb                         
 python3.14-venv                3.14.4-1ubuntu0.2                      deb                         
-pyyaml                         6.0.4                                  python                      
+pyyaml                         6.0.5                                  python                      
 readline-common                8.3-4                                  deb                         
 rust-coreutils                 0.10.0-1ubuntu2~26.04.1                deb                         
 sed                            4.9-2ubuntu1                           deb                         
@@ -209,7 +209,7 @@ sysvinit-utils                 3.15-5ubuntu1                          deb
 tar                            1.35+dfsg-4ubuntu0.4                   deb                         
 tokenizers                     0.23.3                                 python                      
 tomli                          2.4.0                                  python                      
-tqdm                           4.70.1                                 python                      
+tqdm                           4.70.2                                 python                      
 truststore                     0.10.5                                 python                      
 typing-extensions              4.16.0                                 python                      
 tzdata                         2026f-0ubuntu0.26.04.1                 deb                         
@@ -217,6 +217,6 @@ ubuntu-keyring                 2023.11.28.1build1                     deb
 util-linux                     2.41.3-3ubuntu2.4                      deb                         
 wheel                          0.46.3                                 python                      
 wyoming                        1.12.0                                 python                      
-wyoming-faster-whisper         3.12.0                                 python                      
+wyoming-faster-whisper         3.13.0                                 python                      
 zipp                           3.23.0                                 python                      
 zlib1g                         1:1.3.dfsg+really1.3.1-1ubuntu3.2      deb                         
